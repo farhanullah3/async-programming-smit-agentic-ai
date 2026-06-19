@@ -10,6 +10,7 @@ def call_api(url, params=None, headers=None):
             headers=headers or {},
             timeout=10
         )
+        print('Making Request')
         time.sleep(10)
         response.raise_for_status()   # raises on 4xx/5xx
         return response.json()
